@@ -1,0 +1,984 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv>
+  <channel id="24h-5-minute-crafts">
+    <display-name>24H - 5-Minute Crafts</display-name>
+  </channel>
+  <channel id="24h-chapolin">
+    <display-name>24H - Chapolin</display-name>
+  </channel>
+  <channel id="24h-chaves">
+    <display-name>24H - Chaves</display-name>
+  </channel>
+  <channel id="24h-dragon-ball-z">
+    <display-name>24H - Dragon Ball Z</display-name>
+  </channel>
+  <channel id="24h-invencivel">
+    <display-name>24H - Invencivel</display-name>
+  </channel>
+  <channel id="24h-irmao-do-jorel">
+    <display-name>24H - Irmão do Jorel</display-name>
+  </channel>
+  <channel id="24h-master-cheff-brasil">
+    <display-name>24H - MasterChef Brasil</display-name>
+  </channel>
+  <channel id="24h-mr-bean">
+    <display-name>24H - Mr. Bean</display-name>
+  </channel>
+  <channel id="24h-naruto">
+    <display-name>24H - Naruto</display-name>
+  </channel>
+  <channel id="24h-os-jetsons">
+    <display-name>24H - Os Jetsons</display-name>
+  </channel>
+  <channel id="24h-spacetoday">
+    <display-name>24H - SpaceToday</display-name>
+  </channel>
+  <channel id="24h-todo-mundo-odeia-o-chris">
+    <display-name>24H -Todo Mundo Odeia o Chris</display-name>
+  </channel>
+  <channel id="afazenda">
+    <display-name>A Fazenda</display-name>
+  </channel>
+  <channel id="afazenda2">
+    <display-name>A Fazenda 2</display-name>
+  </channel>
+  <channel id="afazenda3">
+    <display-name>A Fazenda 3</display-name>
+  </channel>
+  <channel id="afazenda4">
+    <display-name>A Fazenda 4</display-name>
+  </channel>
+  <channel id="afazenda5">
+    <display-name>A Fazenda 5</display-name>
+  </channel>
+  <channel id="afazenda6">
+    <display-name>A Fazenda 6</display-name>
+  </channel>
+  <channel id="afazenda7">
+    <display-name>A Fazenda 7</display-name>
+  </channel>
+  <channel id="ae">
+    <display-name>A&amp;E</display-name>
+  </channel>
+  <channel id="adultswim">
+    <display-name>Adult Swim</display-name>
+  </channel>
+  <channel id="agtv">
+    <display-name>AG TV</display-name>
+  </channel>
+  <channel id="agrocanal">
+    <display-name>Agro Canal</display-name>
+  </channel>
+  <channel id="agromais">
+    <display-name>Agro Mais</display-name>
+  </channel>
+  <channel id="amazonsat">
+    <display-name>Amazon Sat</display-name>
+  </channel>
+  <channel id="amc">
+    <display-name>amc</display-name>
+  </channel>
+  <channel id="animalplanet">
+    <display-name>Animal Planet</display-name>
+  </channel>
+  <channel id="animetv">
+    <display-name>AnimeTV</display-name>
+  </channel>
+  <channel id="appletv">
+    <display-name>Apple TV</display-name>
+  </channel>
+  <channel id="appletv2">
+    <display-name>Apple TV 2</display-name>
+  </channel>
+  <channel id="appletv3">
+    <display-name>Apple TV 3</display-name>
+  </channel>
+  <channel id="appletv4">
+    <display-name>Apple TV 4</display-name>
+  </channel>
+  <channel id="appletv5">
+    <display-name>Apple TV 5</display-name>
+  </channel>
+  <channel id="appletv6">
+    <display-name>Apple TV 6</display-name>
+  </channel>
+  <channel id="argentinanews">
+    <display-name>Argentina News (ES)</display-name>
+  </channel>
+  <channel id="arte1">
+    <display-name>Arte1</display-name>
+  </channel>
+  <channel id="assimeportugal">
+    <display-name>Assim é Portugal (PT)</display-name>
+  </channel>
+  <channel id="axn">
+    <display-name>AXN</display-name>
+  </channel>
+  <channel id="bandba">
+    <display-name>Band BA</display-name>
+  </channel>
+  <channel id="bandmg">
+    <display-name>Band MG</display-name>
+  </channel>
+  <channel id="bandnews">
+    <display-name>Band News</display-name>
+  </channel>
+  <channel id="bandpa">
+    <display-name>Band PA</display-name>
+  </channel>
+  <channel id="bandpb">
+    <display-name>Band PB</display-name>
+  </channel>
+  <channel id="bandpe">
+    <display-name>Band PE</display-name>
+  </channel>
+  <channel id="bandsp">
+    <display-name>Band SP</display-name>
+  </channel>
+  <channel id="bandsports">
+    <display-name>Band Sports</display-name>
+  </channel>
+  <channel id="bis">
+    <display-name>Bis</display-name>
+  </channel>
+  <channel id="bloomberg">
+    <display-name>Bloomberg</display-name>
+  </channel>
+  <channel id="canal11">
+    <display-name>Canal 11 (PT)</display-name>
+  </channel>
+  <channel id="canalbrasil">
+    <display-name>Canal Brasil</display-name>
+  </channel>
+  <channel id="canale">
+    <display-name>Canal E!</display-name>
+  </channel>
+  <channel id="canalgoat">
+    <display-name>Canal Goat</display-name>
+  </channel>
+  <channel id="canalgoat2">
+    <display-name>Canal Goat 2</display-name>
+  </channel>
+  <channel id="canalgoat3">
+    <display-name>Canal Goat 3</display-name>
+  </channel>
+  <channel id="canalgov">
+    <display-name>Canal Gov</display-name>
+  </channel>
+  <channel id="canaloff">
+    <display-name>Canal Off</display-name>
+  </channel>
+  <channel id="canalrural">
+    <display-name>Canal Rural</display-name>
+  </channel>
+  <channel id="canaluol">
+    <display-name>Canal UOL</display-name>
+  </channel>
+  <channel id="cancao-nova">
+    <display-name>Cancao Nova</display-name>
+  </channel>
+  <channel id="cartoonnetwork">
+    <display-name>Cartoon Network</display-name>
+  </channel>
+  <channel id="cartoonito">
+    <display-name>Cartoonito</display-name>
+  </channel>
+  <channel id="cazetv">
+    <display-name>Cazé TV</display-name>
+  </channel>
+  <channel id="cazetv2">
+    <display-name>Cazé TV 2</display-name>
+  </channel>
+  <channel id="cazetv3">
+    <display-name>Cazé TV 3</display-name>
+  </channel>
+  <channel id="cazetv4">
+    <display-name>Cazé TV 4</display-name>
+  </channel>
+  <channel id="cazetv5">
+    <display-name>Cazé TV 5</display-name>
+  </channel>
+  <channel id="cinemax">
+    <display-name>Cinemax</display-name>
+  </channel>
+  <channel id="cnnbrasil">
+    <display-name>CNN Brasil</display-name>
+  </channel>
+  <channel id="cnnbrasilmoney">
+    <display-name>CNN Brasil Money</display-name>
+  </channel>
+  <channel id="cnnportugal">
+    <display-name>CNN Portugal (PT)</display-name>
+  </channel>
+  <channel id="combrasiltv">
+    <display-name>Com Brasil TV</display-name>
+  </channel>
+  <channel id="combate">
+    <display-name>Combate</display-name>
+  </channel>
+  <channel id="cuaima">
+    <display-name>Cuaima (ES)</display-name>
+  </channel>
+  <channel id="cultura-brasil">
+    <display-name>Cultura Brasil</display-name>
+  </channel>
+  <channel id="cultura-fm">
+    <display-name>Cultura FM</display-name>
+  </channel>
+  <channel id="curta">
+    <display-name>Curta!</display-name>
+  </channel>
+  <channel id="dazn">
+    <display-name>Dazn</display-name>
+  </channel>
+  <channel id="dazn10">
+    <display-name>Dazn 10</display-name>
+  </channel>
+  <channel id="dazn2">
+    <display-name>Dazn 2</display-name>
+  </channel>
+  <channel id="dazn3">
+    <display-name>Dazn 3</display-name>
+  </channel>
+  <channel id="dazn4">
+    <display-name>Dazn 4</display-name>
+  </channel>
+  <channel id="dazn5">
+    <display-name>Dazn 5</display-name>
+  </channel>
+  <channel id="dazn6">
+    <display-name>Dazn 6</display-name>
+  </channel>
+  <channel id="dazn7">
+    <display-name>Dazn 7</display-name>
+  </channel>
+  <channel id="dazn8">
+    <display-name>Dazn 8</display-name>
+  </channel>
+  <channel id="dazn9">
+    <display-name>Dazn 9</display-name>
+  </channel>
+  <channel id="discoverychannel">
+    <display-name>Discovery Channel</display-name>
+  </channel>
+  <channel id="discoveryheh">
+    <display-name>Discovery Home &amp; Health</display-name>
+  </channel>
+  <channel id="discoveryid">
+    <display-name>Discovery ID</display-name>
+  </channel>
+  <channel id="discoverykids">
+    <display-name>Discovery Kids</display-name>
+  </channel>
+  <channel id="discoveryscience">
+    <display-name>Discovery Science</display-name>
+  </channel>
+  <channel id="discoverytheater">
+    <display-name>Discovery Theater</display-name>
+  </channel>
+  <channel id="discoveryturbo">
+    <display-name>Discovery Turbo</display-name>
+  </channel>
+  <channel id="discoveryworld">
+    <display-name>Discovery World</display-name>
+  </channel>
+  <channel id="disneyplus1">
+    <display-name>Disney +</display-name>
+  </channel>
+  <channel id="disneyplus2">
+    <display-name>Disney+ 2</display-name>
+  </channel>
+  <channel id="disneyplus3">
+    <display-name>Disney+ 3</display-name>
+  </channel>
+  <channel id="disneyplus4">
+    <display-name>Disney+ 4</display-name>
+  </channel>
+  <channel id="disneyplus5">
+    <display-name>Disney+ 5</display-name>
+  </channel>
+  <channel id="disneyplus6">
+    <display-name>Disney+ 6</display-name>
+  </channel>
+  <channel id="disneyplus7">
+    <display-name>Disney+ 7</display-name>
+  </channel>
+  <channel id="disneyplus8">
+    <display-name>Disney+ 8</display-name>
+  </channel>
+  <channel id="dreamsex">
+    <display-name>Dream Sex (XXX)</display-name>
+  </channel>
+  <channel id="dreamworks">
+    <display-name>DreamWorks</display-name>
+  </channel>
+  <channel id="dsports">
+    <display-name>DSports (ES)</display-name>
+  </channel>
+  <channel id="dsports2">
+    <display-name>DSports 2 (ES)</display-name>
+  </channel>
+  <channel id="dumdum">
+    <display-name>DumDum</display-name>
+  </channel>
+  <channel id="espn">
+    <display-name>ESPN</display-name>
+  </channel>
+  <channel id="espn2">
+    <display-name>ESPN 2</display-name>
+  </channel>
+  <channel id="espn3">
+    <display-name>ESPN 3</display-name>
+  </channel>
+  <channel id="espn4">
+    <display-name>ESPN 4</display-name>
+  </channel>
+  <channel id="espn5">
+    <display-name>ESPN 5</display-name>
+  </channel>
+  <channel id="espn6">
+    <display-name>ESPN 6</display-name>
+  </channel>
+  <channel id="eurosport">
+    <display-name>Eurosport</display-name>
+  </channel>
+  <channel id="eurosport2">
+    <display-name>Eurosport 2</display-name>
+  </channel>
+  <channel id="eventos1">
+    <display-name>Eventos</display-name>
+  </channel>
+  <channel id="eventos2">
+    <display-name>Eventos 2</display-name>
+  </channel>
+  <channel id="eventos3">
+    <display-name>Eventos 3</display-name>
+  </channel>
+  <channel id="eventos4">
+    <display-name>Eventos 4</display-name>
+  </channel>
+  <channel id="fashiontv">
+    <display-name>FashionTV</display-name>
+  </channel>
+  <channel id="fifa">
+    <display-name>FIFA+</display-name>
+  </channel>
+  <channel id="fifa2">
+    <display-name>FIFA+ 2</display-name>
+  </channel>
+  <channel id="fifa3">
+    <display-name>FIFA+ 3</display-name>
+  </channel>
+  <channel id="fifa4">
+    <display-name>FIFA+ 4</display-name>
+  </channel>
+  <channel id="filmarts">
+    <display-name>Film&amp;Arts</display-name>
+  </channel>
+  <channel id="fishtv">
+    <display-name>Fish TV</display-name>
+  </channel>
+  <channel id="flohockey">
+    <display-name>FloHockey</display-name>
+  </channel>
+  <channel id="foodnetwork">
+    <display-name>Food Network</display-name>
+  </channel>
+  <channel id="foxsports1">
+    <display-name>Fox Sports 1</display-name>
+  </channel>
+  <channel id="foxsports2">
+    <display-name>Fox Sports 2</display-name>
+  </channel>
+  <channel id="ftfsports">
+    <display-name>FTF Sports (EN)</display-name>
+  </channel>
+  <channel id="fueltv">
+    <display-name>Fuel TV</display-name>
+  </channel>
+  <channel id="futura">
+    <display-name>Futura</display-name>
+  </channel>
+  <channel id="gazeta">
+    <display-name>Gazeta</display-name>
+  </channel>
+  <channel id="geekdot">
+    <display-name>Geekdot</display-name>
+  </channel>
+  <channel id="getv">
+    <display-name>GeTV</display-name>
+  </channel>
+  <channel id="globoal">
+    <display-name>Globo AL</display-name>
+  </channel>
+  <channel id="globoam">
+    <display-name>Globo AM</display-name>
+  </channel>
+  <channel id="globoba">
+    <display-name>Globo BA</display-name>
+  </channel>
+  <channel id="globodf">
+    <display-name>Globo DF</display-name>
+  </channel>
+  <channel id="globogo">
+    <display-name>Globo GO</display-name>
+  </channel>
+  <channel id="globomg">
+    <display-name>Globo MG</display-name>
+  </channel>
+  <channel id="globoms">
+    <display-name>Globo MS</display-name>
+  </channel>
+  <channel id="globonews">
+    <display-name>Globo News</display-name>
+  </channel>
+  <channel id="globorj">
+    <display-name>Globo RJ</display-name>
+  </channel>
+  <channel id="globors">
+    <display-name>Globo RS</display-name>
+  </channel>
+  <channel id="globosp">
+    <display-name>Globo SP</display-name>
+  </channel>
+  <channel id="globoplaynovelas">
+    <display-name>Globoplay Novelas</display-name>
+  </channel>
+  <channel id="gloob">
+    <display-name>Gloob</display-name>
+  </channel>
+  <channel id="gloobinho">
+    <display-name>Gloobinho</display-name>
+  </channel>
+  <channel id="gnt">
+    <display-name>GNT</display-name>
+  </channel>
+  <channel id="gospelcartoon">
+    <display-name>Gospel Cartoon</display-name>
+  </channel>
+  <channel id="hbo">
+    <display-name>HBO</display-name>
+  </channel>
+  <channel id="hbo2">
+    <display-name>HBO 2</display-name>
+  </channel>
+  <channel id="hbofamily">
+    <display-name>HBO Family</display-name>
+  </channel>
+  <channel id="hbomundi">
+    <display-name>HBO Mundi</display-name>
+  </channel>
+  <channel id="hboplus">
+    <display-name>HBO Plus</display-name>
+  </channel>
+  <channel id="hbopop">
+    <display-name>HBO Pop</display-name>
+  </channel>
+  <channel id="hbosignature">
+    <display-name>HBO Signature</display-name>
+  </channel>
+  <channel id="hboxtreme">
+    <display-name>HBO Xtreme</display-name>
+  </channel>
+  <channel id="hgtv">
+    <display-name>HGTV</display-name>
+  </channel>
+  <channel id="hiltonchannel">
+    <display-name>Hilton Channel</display-name>
+  </channel>
+  <channel id="history">
+    <display-name>History</display-name>
+  </channel>
+  <channel id="history2">
+    <display-name>History 2</display-name>
+  </channel>
+  <channel id="jennylive">
+    <display-name>Jenny Live (XXX)</display-name>
+  </channel>
+  <channel id="jovempannews">
+    <display-name>Jovem Pan News</display-name>
+  </channel>
+  <channel id="lacrossetv">
+    <display-name>Lacrosse TV</display-name>
+  </channel>
+  <channel id="lifetime">
+    <display-name>Lifetime</display-name>
+  </channel>
+  <channel id="loading">
+    <display-name>Loading</display-name>
+  </channel>
+  <channel id="max1">
+    <display-name>Max</display-name>
+  </channel>
+  <channel id="max2">
+    <display-name>Max 2</display-name>
+  </channel>
+  <channel id="max3">
+    <display-name>Max 3</display-name>
+  </channel>
+  <channel id="max4">
+    <display-name>Max 4</display-name>
+  </channel>
+  <channel id="max5">
+    <display-name>Max 5</display-name>
+  </channel>
+  <channel id="max6">
+    <display-name>Max 6</display-name>
+  </channel>
+  <channel id="max7">
+    <display-name>Max 7</display-name>
+  </channel>
+  <channel id="maxanime">
+    <display-name>Max Anime (ES)</display-name>
+  </channel>
+  <channel id="megapix">
+    <display-name>Megapix</display-name>
+  </channel>
+  <channel id="miamitv">
+    <display-name>Miami TV</display-name>
+  </channel>
+  <channel id="miamitvdj">
+    <display-name>MiamiTV DJ (ES)</display-name>
+  </channel>
+  <channel id="miamitvevents">
+    <display-name>MiamiTV Events (ES)</display-name>
+  </channel>
+  <channel id="miamitvfashion">
+    <display-name>MiamiTV Fashion (ES)</display-name>
+  </channel>
+  <channel id="miamitvfood">
+    <display-name>MiamiTV Food (ES)</display-name>
+  </channel>
+  <channel id="miamitvgold">
+    <display-name>MiamiTV Gold (ES)</display-name>
+  </channel>
+  <channel id="miamitvhealth">
+    <display-name>MiamiTV Health (ES)</display-name>
+  </channel>
+  <channel id="miamitvkids">
+    <display-name>MiamiTV Kids (ES)</display-name>
+  </channel>
+  <channel id="miamitvlatino">
+    <display-name>MiamiTV Latino (ES)</display-name>
+  </channel>
+  <channel id="miamitvlife">
+    <display-name>MiamiTV Life (ES)</display-name>
+  </channel>
+  <channel id="miamitvmistery">
+    <display-name>MiamiTV Mistery (ES)</display-name>
+  </channel>
+  <channel id="miamitvmodels">
+    <display-name>MiamiTV Models (ES)</display-name>
+  </channel>
+  <channel id="miamitvmusic">
+    <display-name>MiamiTV Music (ES)</display-name>
+  </channel>
+  <channel id="mlb">
+    <display-name>MLB</display-name>
+  </channel>
+  <channel id="modoviagem">
+    <display-name>Modo Viagem</display-name>
+  </channel>
+  <channel id="motorvision">
+    <display-name>Motorvision</display-name>
+  </channel>
+  <channel id="moviesphere">
+    <display-name>MovieSphere</display-name>
+  </channel>
+  <channel id="mtv">
+    <display-name>MTV</display-name>
+  </channel>
+  <channel id="multishow">
+    <display-name>Multishow</display-name>
+  </channel>
+  <channel id="musicbox">
+    <display-name>Music Box</display-name>
+  </channel>
+  <channel id="mytimemovienetwork">
+    <display-name>MyTime Movie Network</display-name>
+  </channel>
+  <channel id="nsports">
+    <display-name>N Sports</display-name>
+  </channel>
+  <channel id="nsports2">
+    <display-name>N Sports 2</display-name>
+  </channel>
+  <channel id="nsports3">
+    <display-name>N Sports 3</display-name>
+  </channel>
+  <channel id="nbaleaguepass">
+    <display-name>NBA League Pass 1</display-name>
+  </channel>
+  <channel id="nbaleaguepass2">
+    <display-name>NBA League Pass 2</display-name>
+  </channel>
+  <channel id="nbaleaguepass3">
+    <display-name>NBA League Pass 3</display-name>
+  </channel>
+  <channel id="nbaleaguepass4">
+    <display-name>NBA League Pass 4</display-name>
+  </channel>
+  <channel id="nbaleaguepass5">
+    <display-name>NBA League Pass 5</display-name>
+  </channel>
+  <channel id="nbaleaguepass6">
+    <display-name>NBA League Pass 6</display-name>
+  </channel>
+  <channel id="nbatv">
+    <display-name>NBA TV</display-name>
+  </channel>
+  <channel id="nhlnetwork">
+    <display-name>NHL Network</display-name>
+  </channel>
+  <channel id="nickonline">
+    <display-name>Nickonline</display-name>
+  </channel>
+  <channel id="paramount">
+    <display-name>Paramount+</display-name>
+  </channel>
+  <channel id="paramount2">
+    <display-name>Paramount+ 2</display-name>
+  </channel>
+  <channel id="paramount3">
+    <display-name>Paramount+ 3</display-name>
+  </channel>
+  <channel id="paramount4">
+    <display-name>Paramount+ 4</display-name>
+  </channel>
+  <channel id="penthouse">
+    <display-name>PENTHOUSE (XXX)</display-name>
+  </channel>
+  <channel id="playtv">
+    <display-name>Play TV</display-name>
+  </channel>
+  <channel id="playboytv">
+    <display-name>PlayBoy TV (XXX)</display-name>
+  </channel>
+  <channel id="portocanal">
+    <display-name>Porto Canal (PT)</display-name>
+  </channel>
+  <channel id="premiere">
+    <display-name>Premiere 1</display-name>
+  </channel>
+  <channel id="premiere-2">
+    <display-name>Premiere 2</display-name>
+  </channel>
+  <channel id="premiere-3">
+    <display-name>Premiere 3</display-name>
+  </channel>
+  <channel id="premiere-4">
+    <display-name>Premiere 4</display-name>
+  </channel>
+  <channel id="premiere-5">
+    <display-name>Premiere 5</display-name>
+  </channel>
+  <channel id="premiere-6">
+    <display-name>Premiere 6</display-name>
+  </channel>
+  <channel id="premiere-7">
+    <display-name>Premiere 7</display-name>
+  </channel>
+  <channel id="premiere-8">
+    <display-name>Premiere 8</display-name>
+  </channel>
+  <channel id="primebox">
+    <display-name>Prime Box</display-name>
+  </channel>
+  <channel id="primevideo">
+    <display-name>Prime Video</display-name>
+  </channel>
+  <channel id="primevideo2">
+    <display-name>Prime Video 2</display-name>
+  </channel>
+  <channel id="primevideo3">
+    <display-name>Prime Video 3</display-name>
+  </channel>
+  <channel id="primevideo4">
+    <display-name>Prime Video 4</display-name>
+  </channel>
+  <channel id="racer">
+    <display-name>Racer (EN)</display-name>
+  </channel>
+  <channel id="racerselect">
+    <display-name>Racer Select (EN)</display-name>
+  </channel>
+  <channel id="realmadridtv">
+    <display-name>Real Madrid TV</display-name>
+  </channel>
+  <channel id="recordmt">
+    <display-name>Record MT</display-name>
+  </channel>
+  <channel id="recordnews">
+    <display-name>Record News</display-name>
+  </channel>
+  <channel id="recordpb">
+    <display-name>Record PB</display-name>
+  </channel>
+  <channel id="recordrn">
+    <display-name>Record RN</display-name>
+  </channel>
+  <channel id="recordro">
+    <display-name>Record RO</display-name>
+  </channel>
+  <channel id="recordsp">
+    <display-name>Record SP</display-name>
+  </channel>
+  <channel id="redbulltv">
+    <display-name>Red Bull TV</display-name>
+  </channel>
+  <channel id="redebrasil">
+    <display-name>Rede Brasil</display-name>
+  </channel>
+  <channel id="redegospel">
+    <display-name>Rede Gospel</display-name>
+  </channel>
+  <channel id="redeminas">
+    <display-name>Rede Minas</display-name>
+  </channel>
+  <channel id="redeseculo21">
+    <display-name>Rede Século 21</display-name>
+  </channel>
+  <channel id="redesuper">
+    <display-name>Rede Super</display-name>
+  </channel>
+  <channel id="redevida">
+    <display-name>Rede Vida</display-name>
+  </channel>
+  <channel id="redetv">
+    <display-name>RedeTV</display-name>
+  </channel>
+  <channel id="retrocartoon">
+    <display-name>Retrô Cartoon</display-name>
+  </channel>
+  <channel id="runtime">
+    <display-name>RunTime</display-name>
+  </channel>
+  <channel id="sbt">
+    <display-name>SBT</display-name>
+  </channel>
+  <channel id="sbtkids">
+    <display-name>SBT Kids</display-name>
+  </channel>
+  <channel id="sbtnews">
+    <display-name>SBT News</display-name>
+  </channel>
+  <channel id="sbtnovelas">
+    <display-name>SBT Novelas</display-name>
+  </channel>
+  <channel id="sbtpi">
+    <display-name>SBT PI</display-name>
+  </channel>
+  <channel id="sbtraiz">
+    <display-name>SBT Raiz</display-name>
+  </channel>
+  <channel id="seriesclassic">
+    <display-name>Séries Classic</display-name>
+  </channel>
+  <channel id="sesctv">
+    <display-name>SescTV</display-name>
+  </channel>
+  <channel id="sexprive">
+    <display-name>Sexprive (XXX)</display-name>
+  </channel>
+  <channel id="sextreme">
+    <display-name>sextreme (XXX)</display-name>
+  </channel>
+  <channel id="sexyhot">
+    <display-name>Sexy Hot (XXX)</display-name>
+  </channel>
+  <channel id="sony">
+    <display-name>Sony</display-name>
+  </channel>
+  <channel id="sonymovies">
+    <display-name>Sony Movies</display-name>
+  </channel>
+  <channel id="sonyone">
+    <display-name>Sony One</display-name>
+  </channel>
+  <channel id="space">
+    <display-name>Space</display-name>
+  </channel>
+  <channel id="spark-tv-luz-e-amor">
+    <display-name>Spark Tv Luz e Amor</display-name>
+  </channel>
+  <channel id="sporttvplus">
+    <display-name>Sport TV +</display-name>
+  </channel>
+  <channel id="sporttv">
+    <display-name>Sport TV 1 (PT)</display-name>
+  </channel>
+  <channel id="sporttv2">
+    <display-name>Sport TV 2 (PT)</display-name>
+  </channel>
+  <channel id="sporttv3">
+    <display-name>Sport TV 3 (PT)</display-name>
+  </channel>
+  <channel id="sporttv4">
+    <display-name>Sport TV 4 (PT)</display-name>
+  </channel>
+  <channel id="sporttv5">
+    <display-name>Sport TV 5 (PT)</display-name>
+  </channel>
+  <channel id="sporttv6">
+    <display-name>Sport TV 6 (PT)</display-name>
+  </channel>
+  <channel id="sportitalia">
+    <display-name>Sportitalia (IT)</display-name>
+  </channel>
+  <channel id="sportv">
+    <display-name>SporTV</display-name>
+  </channel>
+  <channel id="sportv2">
+    <display-name>SporTV 2</display-name>
+  </channel>
+  <channel id="sportv3">
+    <display-name>SporTV 3</display-name>
+  </channel>
+  <channel id="sportv4">
+    <display-name>SporTV 4</display-name>
+  </channel>
+  <channel id="sportynet">
+    <display-name>SportyNet</display-name>
+  </channel>
+  <channel id="sportynet2">
+    <display-name>SportyNet 2</display-name>
+  </channel>
+  <channel id="sportynet3">
+    <display-name>SportyNet 3</display-name>
+  </channel>
+  <channel id="studiouniversal">
+    <display-name>Studio Universal</display-name>
+  </channel>
+  <channel id="surftvnow">
+    <display-name>Surf Now TV (EN)</display-name>
+  </channel>
+  <channel id="tcm">
+    <display-name>TCM</display-name>
+  </channel>
+  <channel id="telecineaction">
+    <display-name>Telecine Action</display-name>
+  </channel>
+  <channel id="telecinecult">
+    <display-name>Telecine Cult</display-name>
+  </channel>
+  <channel id="telecinefun">
+    <display-name>Telecine Fun</display-name>
+  </channel>
+  <channel id="telecinepipoca">
+    <display-name>Telecine Pipoca</display-name>
+  </channel>
+  <channel id="telecinepremium">
+    <display-name>Telecine Premium</display-name>
+  </channel>
+  <channel id="telecinetouch">
+    <display-name>Telecine Touch</display-name>
+  </channel>
+  <channel id="tennischannel">
+    <display-name>Tennis Channel</display-name>
+  </channel>
+  <channel id="terraviva">
+    <display-name>Terraviva</display-name>
+  </channel>
+  <channel id="tlc">
+    <display-name>TLC</display-name>
+  </channel>
+  <channel id="tnt">
+    <display-name>TNT</display-name>
+  </channel>
+  <channel id="tntnovelas">
+    <display-name>TNT Novelas</display-name>
+  </channel>
+  <channel id="tntseries">
+    <display-name>TNT Series</display-name>
+  </channel>
+  <channel id="toon-goggles">
+    <display-name>Toon Goggles</display-name>
+  </channel>
+  <channel id="tooncast">
+    <display-name>Tooncast</display-name>
+  </channel>
+  <channel id="tracebrasil">
+    <display-name>Trace Brasil</display-name>
+  </channel>
+  <channel id="travelbox">
+    <display-name>Travel Box</display-name>
+  </channel>
+  <channel id="tvalego">
+    <display-name>TV Alego</display-name>
+  </channel>
+  <channel id="tvalmg">
+    <display-name>TV ALMG</display-name>
+  </channel>
+  <channel id="tvaparecida">
+    <display-name>TV Aparecida</display-name>
+  </channel>
+  <channel id="tvbrasil">
+    <display-name>TV Brasil</display-name>
+  </channel>
+  <channel id="tvcamara">
+    <display-name>TV Câmara</display-name>
+  </channel>
+  <channel id="tv-classicos">
+    <display-name>TV Clássicos</display-name>
+  </channel>
+  <channel id="tvcultura">
+    <display-name>TV Cultura</display-name>
+  </channel>
+  <channel id="tvescola">
+    <display-name>TV Escola</display-name>
+  </channel>
+  <channel id="tvevangelizar">
+    <display-name>TV Evangelizar</display-name>
+  </channel>
+  <channel id="tvkidmais">
+    <display-name>TV KIDMAIS</display-name>
+  </channel>
+  <channel id="tvmaanaim">
+    <display-name>TV Maanaim</display-name>
+  </channel>
+  <channel id="tvnovotempo">
+    <display-name>TV Novo Tempo</display-name>
+  </channel>
+  <channel id="tvpaieterno">
+    <display-name>TV Pai Eterno</display-name>
+  </channel>
+  <channel id="tvratimbum">
+    <display-name>TV Rá Tim Bum</display-name>
+  </channel>
+  <channel id="tycsports">
+    <display-name>TyC Sports (ES)</display-name>
+  </channel>
+  <channel id="ufcfightpass">
+    <display-name>UFC Fight Pass</display-name>
+  </channel>
+  <channel id="universalpremiere">
+    <display-name>Universal Premiere</display-name>
+  </channel>
+  <channel id="universalreality">
+    <display-name>Universal Reality</display-name>
+  </channel>
+  <channel id="universaltv">
+    <display-name>Universal TV</display-name>
+  </channel>
+  <channel id="usa">
+    <display-name>USA</display-name>
+  </channel>
+  <channel id="venus">
+    <display-name>Venus (XXX)</display-name>
+  </channel>
+  <channel id="warner">
+    <display-name>Warner</display-name>
+  </channel>
+  <channel id="winsports">
+    <display-name>Win Sports</display-name>
+  </channel>
+  <channel id="woohoo">
+    <display-name>Woohoo</display-name>
+  </channel>
+  <channel id="xsports">
+    <display-name>XSports</display-name>
+  </channel>
+  <channel id="xtremetv">
+    <display-name>XTREME TV</display-name>
+  </channel>
+</tv>
